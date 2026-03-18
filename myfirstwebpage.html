@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>University Portal</title>
+    </head>
+    <style>
+   #title {
+    color:white;
+    text-align:center;
+    background-color:rgb(17, 17, 30);
+   }
+   nav a {
+    padding: 40px;
+    text-align:center;
+    color:black;
+    Font-Size:20px
+   }
+   .Profile-button{
+    position:fixed;
+    top: 70px;
+    right:10px;
+    padding: 8px 14px;
+    color:black;
+   }
+   .details {
+    display: none;
+   }
+   .announcement-box {
+    width: 500px;
+    margin: 50px auto;
+    background-color:lightgreen;
+    text-align:center;
+   border: 2px solid black;
+   }
+   .Contact {
+width: 1000px;
+text-align:right;
+   }
+   table {
+border: 1px solid black;
+
+   } 
+   th,td {
+   text-align:center;
+  padding: 20px;
+  border: 1px solid black;
+   }
+
+    </style>
+    <body style="background-color:rgb(227, 235, 237); background-image: url('image.jpg'); background-size: cover; background-repeat: no-repeat;">
+        
+        <header>
+        <h1 id="title" >Riga Nordic University</h1>
+        </header>
+        <button class="Profile-button">Marsha Saji</button>
+        <nav>
+            <a href="#" onclick="showsection('home')">Home</a>
+         
+            <a href="#" onclick="showsection('courses')">Courses</a>
+            <a href="#" onclick="showsection('grades')">Grades</a>
+            <a href="#" onclick="showsection('schedule')">Schedule</a>
+            <a href="#" onclick="showsection('attendance')">Attendance</a>
+        </nav>
+        <br> <br>
+        <div id ="home" class = "details">
+        <h3 style="Text-align:center;">Welcome to Student Learning Portal.</h3>
+    
+        <div class ="announcement-box">
+        <h4>Announcement</h4>
+        <p>Erasmus Applications Open 2026.</p>
+        <p>Please contact Study department by 01 May 2026.</p>
+       </div>
+       <div class ="Contact">
+       <h4>Contact Us</h4>
+       <p>Address: 1, Valerija Seiles Street, building 5, Room 214, Riga, LV-1019, Latvia
+Telephone: +371 67241591</p>
+<p>Monday – Friday: 10:00 – 17:00</p>
+<p>Saturday, Sunday: Closed</p>
+       </div>
+        <img src="ISMA.jpg" Width="900" style="padding:50px;">
+        </div>
+        
+        
+        <div id="courses" class = "details">
+            <h2>Courses</h2>
+            <ul>
+        <li>Software Development</li>
+        <li>Object oriented Programming</li>
+        <li>Web Technologies</li>
+        <li>Information Security</li>
+            </ul>
+        </div>
+        <div id="grades" class = "details">
+            <h2>Grades</h2>
+            <p>Please find your grades attached below </p>
+            <table>
+                <tr>
+           <th>Subject</th> 
+           <th>Student ID</th>
+           <th>Grade</th>
+           <th>Semester</th>
+           </tr>
+           <tr>
+            <td>Web Technologies</td>
+            <td>1234</td>
+            <td>A</td>
+            <td>6</td>
+           </tr>
+           <tr>
+            <td>Web Technologies</td>
+            <td>5678</td>
+            <td>A</td>
+            <td>6</td>
+           </tr>
+           <tr>
+            <td>Web Technologies</td>
+            <td>9876</td>
+            <td>C</td>
+            <td>6</td>
+           </tr>
+           <tr>
+            <td>Web Technologies</td>
+            <td>9875</td>
+            <td>B</td>
+            <td>6</td>
+           </tr>
+           <tr>
+            <td>Object Oriented programming</td>
+            <td>1789</td>
+            <td>A</td>
+            <td>7</td>
+           </tr>
+           <tr>
+            <td>Object Oriented programming</td>
+            <td>1787</td>
+            <td>C</td>
+            <td>7</td>
+           </tr>
+           <tr>
+            <td>Object Oriented programming</td>
+            <td>1387</td>
+            <td>B</td>
+            <td>7</td>
+           </tr>
+           </table>
+        </div>
+        <div id="schedule" class = "details">
+            <h2>Schedules</h2>
+           
+        </div>
+        <div id="attendance" class = "details">
+            <h2>Attendance</h2>
+            
+                <label>Course-</label>
+                <select>
+                    <option>Software Development</option>
+                    <option>Object oriented Programming</option>
+                    <option>Web Technologies</option>
+                    <option>Information Security</option>
+                </select>
+                <br> <br>
+                 <label>Date-</label>
+                 <input type ="date">
+           <br> <br> <br>
+           
+            <table>
+                <tr>
+                    <th>Student ID</th>
+                    <th>Student Name</th>
+                    <th>Status</th>
+                    <th>Attendance</th>
+                </tr>
+                <tr>
+                    <td>1235</td>
+                    <td>Marsha Saji</td>
+                    <td id="a1">Not Marked</td>
+                    <td>
+                        <button onclick="markPresent('a1')">Present</button>
+                        <button onclick="markAbsent('a1')">Absent</button>
+                    </td>    
+                </tr>
+                <tr>
+                    <td>9870</td>
+                    <td>Silvia </td>
+                    <td id="a2">Not Marked</td>
+                    <td>
+                        <button onclick="markPresent('a2')">Present</button>
+                        <button onclick="markAbsent('a2')">Absent</button>
+                    </td>    
+                </tr>
+                <tr>
+                    <td>5467</td>
+                    <td>Sam Smith</td>
+                    <td id="a3">Not Marked</td>
+                    <td>
+                         <button onclick="markPresent('a3')">Present</button>
+                        <button onclick="markAbsent('a3')">Absent</button>
+                    </td> 
+                </tr>
+                <tr>
+                    <td>6789</td>
+                    <td>Gates Simon</td>
+                    <td id="a4">Not Marked</td>
+                    <td>
+                         <button onclick="markPresent('a4')">Present</button>
+                        <button onclick="markAbsent('a4')">Absent</button>
+                    </td>
+                </tr>
+            </table> <br> <br>
+            <button>Submit</button>
+            <br> <br> 
+            <p id="result"><b>Present: 0 | Absent: 0</b></p>
+        </div>
+        <script>
+            function showsection(id){
+        document.getElementById("home").style.display="none";
+    
+        document.getElementById("courses").style.display="none";
+        document.getElementById("schedule").style.display="none";
+        document.getElementById("grades").style.display="none";
+        document.getElementById("attendance").style.display="none";
+        document.getElementById(id).style.display="block";
+            }
+            
+
+            function markPresent(id){
+                document.getElementById(id).innerHTML= "Present";
+            update();
+              
+            }
+            function markAbsent(id){
+                document.getElementById(id).innerHTML = "Absent";
+               update();
+            }
+            
+
+            function update(){
+            let present=0;
+            let absent=0;
+             let a1 = document.getElementById("a1").innerHTML;
+            let a2 = document.getElementById("a2").innerHTML;
+            let a3 = document.getElementById("a3").innerHTML;
+            let a4 = document.getElementById("a4").innerHTML;
+  if(a1 == "Present") {
+    present++;
+  }
+  if(a1 == "Absent") {
+    absent++;
+  }
+  if(a2 == "Present") {
+    present++;
+  }
+  if(a2 == "Absent") {
+    absent++;
+}
+if(a3 == "Present") {
+    present++;}
+    if(a3 == "Absent") {
+    absent++;}
+    if(a4 == "Present") {
+    present++;}
+    if(a4 == "Absent") {
+    absent++;}
+
+     document.getElementById("result").innerHTML =
+    "Present: " + present + " | Absent: " + absent;
+            }
+       
+        </script>
+
+        <footer>
+            <p>Copyright 2026</p>
+        </footer>
+        </body>
+
+   
+
+</html>

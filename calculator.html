@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Simple Calculator</title>
+</head>
+<style>
+
+#title {
+text-align:center;
+color:green;
+}
+input {
+width:400px;
+
+}
+
+button {
+width:100px;
+background-color:green;
+font-size:20px;
+}
+
+</style>
+<body>
+<h1 id="title">Calculator</h1>
+<input type="text" id="show";>
+
+<br>
+
+<button onclick="addvalue(7)">7</button>
+<button onclick="addvalue(8)">8</button>
+<button onclick="addvalue(9)">9</button>
+<button onclick="addvalue('+')">+</button>
+<br>
+<button onclick="addvalue(4)">4</button>
+<button onclick="addvalue(5)">5</button>
+<button onclick="addvalue(6)">6</button>
+<button onclick="addvalue('-')">-</button>
+<br>
+<button onclick="addvalue(1)">1</button>
+<button onclick="addvalue(2)">2</button>
+<button onclick="addvalue(3)">3</button>
+<button onclick="addvalue('*')">*</button>
+<br>
+<button onclick="cleardisplay()">C</button>
+<button onclick="addvalue(0)">0</button>
+<button onclick="answer()">=</button>
+<button onclick="addvalue('/')">/</button>
+
+<script>
+function addvalue(value) {
+document.getElementById("show").value += value;
+}
+function cleardisplay() {
+document.getElementById("show").value = "";
+}
+
+function answer() {
+let result = document.getElementById("show").value;
+document.getElementById("show").value = eval(result);
+}
+</script>
+
+</body>
+</html>
